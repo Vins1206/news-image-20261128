@@ -4,35 +4,46 @@
 [![make.fun rank](https://make.fun/badge/news-image-20261128/Vins1206/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 [![make.fun reward](https://make.fun/badge/news-image-20261128/Vins1206/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
 
-One image summing up world news for **Saturday 28 November 2026**: a
-poster — "THE WORLD TODAY" — led by one big procedurally textured dusk
-scene of the day's lead story (a blast beside a school in Kunar,
-Afghanistan, with mountain ridges, a low sun, a rescue van, a blast with
-sparks and a fractal smoke plume), with six stories from the day in large
-type throughout and textured scene bands for Ukraine and Taiwan.
+A single picture of the world's news on **Saturday 28 November 2026**,
+drawn from scratch by a small Python program. The front page is headed
+"THE WORLD TODAY" and dated, with a big dusk scene for the lead story
+and five more stories below it — six in all, from six different parts
+of the world.
 
-- **Lead — Kunar, Afghanistan:** blast at a depot beside a school in
-  Asadabad kills 7 students, about 99 hurt.
-- **Ukraine:** Russia says it shot down 1,246 Ukrainian drones overnight,
-  a record claim; Kyiv offers a Black Sea ceasefire.
-- **Riyadh:** Saudi defences intercept a Houthi cruise missile over Riyadh.
-- **Taiwan:** local elections in 22 cities and counties, plus a nuclear
-  referendum, as China sends 33 warplanes and 8 warships nearby.
-- **Victoria, Australia:** Labor loses after 12 years; Jess Wilson to
-  become the first popularly elected female premier.
-- **Kenya:** doomsday cult leader Paul Mackenzie guilty over 123 deaths.
+What the picture shows:
 
-## Run
+- **Kunar, Afghanistan (the lead):** a depot blast next to a school in
+  Asadabad. Seven pupils were killed and about ninety-nine people hurt.
+- **Ukraine:** Russia claims 1,246 Ukrainian drones were shot down in
+  one night, and Kyiv offers a ceasefire on the Black Sea.
+- **Riyadh:** Saudi air defences shoot down a Houthi cruise missile
+  aimed at the capital.
+- **Taiwan:** people vote in local elections across 22 cities and
+  counties, with a referendum on nuclear power, while 33 Chinese
+  warplanes and eight warships operate nearby.
+- **Victoria, Australia:** Labor loses power after twelve years, and
+  Jess Wilson is set to become the state's first popularly elected
+  woman premier.
+- **Kenya:** doomsday preacher Paul Mackenzie is found guilty over
+  the deaths of 123 followers.
+
+## How it is drawn
+
+`main.py` is pure Python 3.13 with no third-party packages: a little
+canvas class, a stroke lettering set drawn from line segments, value
+noise and fractal smoke for texture, and a hand-rolled PNG writer.
+There is no network access, no clock and no randomness, so repeated
+runs produce identical bytes.
+
+## Run it
 
 ```sh
 python3 main.py
 ```
 
-Pure Python 3.13 standard library only — no network, no randomness, no
-clock. Deterministic: every run writes the same bytes to
-`/output/entry.png` (override with `MAKEFUN_OUTPUT_DIR`). Output is a
-1024x1024 PNG, well under 1 MiB.
+The program writes a 1024 by 1024 PNG to `/output/entry.png`. Set
+`MAKEFUN_OUTPUT_DIR` to choose a different folder.
 
-## License
+## Licence
 
 MIT — see [LICENSE](LICENSE).
